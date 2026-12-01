@@ -1,0 +1,583 @@
+[
+  {
+    "path": "build/soong",
+    "repository": "cloyuri_android_build_soong",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_build_soong",
+    "revision": "bdbb93ea47da85ed4ae166d3622ac87f33ddacbd",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/qcom/common",
+    "repository": "cloyuri_android_device_qcom_common",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_qcom_common",
+    "revision": "a444311ed7e24551d21ba9b5e9c03944336320aa",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/qcom/kernelscripts",
+    "repository": "cloyuri_android_device_qcom_kernelscripts",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_qcom_kernelscripts",
+    "revision": "0d05f27abaf7a0cb4ab296be67f66c2137e4676f",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/qcom/sepolicy",
+    "repository": "cloyuri_android_device_qcom_sepolicy",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_qcom_sepolicy",
+    "revision": "6a50fe3bc7088e2919bae41614897f9a16e3d97a",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/qcom/sepolicy_vndr",
+    "repository": "cloyuri_android_device_qcom_sepolicy_vndr",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_qcom_sepolicy_vndr",
+    "revision": "b654faa26df47c0e4cc9c96f5baf31f73869348c",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/qcom/vendor-common",
+    "repository": "cloyuri_android_device_qcom_vendor-common",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_qcom_vendor-common",
+    "revision": "0b538e486bc0a20e8d8fcf80db1cde7b248688cc",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/qcom/wlan",
+    "repository": "cloyuri_android_device_qcom_wlan",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_qcom_wlan",
+    "revision": "1ce3e893547d0e8234e62bc2389d06665c9bc02f",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/xiaomi/fuxi",
+    "repository": "cloyuri_android_device_xiaomi_fuxi",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_xiaomi_fuxi",
+    "revision": "23c1f0537457a65949e10a1857008dd854dd7581",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/xiaomi/fuxi-kernel",
+    "repository": "cloyuri_android_device_xiaomi_fuxi-kernel",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_xiaomi_fuxi-kernel",
+    "revision": "a3a652f361ff1964570ad0dc2c9523237d73d70c",
+    "excluded_file_count": 515
+  },
+  {
+    "path": "device/xiaomi/sepolicy",
+    "repository": "cloyuri_android_device_xiaomi_sepolicy",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_xiaomi_sepolicy",
+    "revision": "bdd49a811008bb93bfc7445d6d9f4bad1c9c5d1b",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/xiaomi/sm8550-common",
+    "repository": "cloyuri_android_device_xiaomi_sm8550-common",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_xiaomi_sm8550-common",
+    "revision": "bd416e47d3ef54313b586ee6c12156635c8f6060",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "device/xiaomi/sm8550-platform-common",
+    "repository": "cloyuri_android_device_xiaomi_sm8550-platform-common",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_xiaomi_sm8550-platform-common",
+    "revision": "f449e5fecc07d671b62a288ed847d37dfeaad81e",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "external/json-c",
+    "repository": "cloyuri_android_external_json-c",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_external_json-c",
+    "revision": "44c6058949f85dc552fbf9d614e74af5897f641e",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "external/tinycompress",
+    "repository": "cloyuri_android_external_tinycompress",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_external_tinycompress",
+    "revision": "5bfe0d02228b50148ec30ed6b94e52b915f712cf",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "frameworks/av",
+    "repository": "cloyuri_android_frameworks_av",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_frameworks_av",
+    "revision": "5df92b6f6e699fc5044b9f9237bb71086b28f9a6",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "frameworks/base",
+    "repository": "cloyuri_android_frameworks_base",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_frameworks_base",
+    "revision": "d0e86080774e2e4a5354f7e05e55a0343b59b42c",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "frameworks/native",
+    "repository": "cloyuri_android_frameworks_native",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_frameworks_native",
+    "revision": "f0db5cc30f32c7e7a2bad3b6fc172b923cc8a246",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/cloyuri",
+    "repository": "cloyuri_android_hardware_cloyuri",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_cloyuri",
+    "revision": "5f9bc1e8391ade897e9441d90e266a5a265bcfb1",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/interfaces",
+    "repository": "cloyuri_android_hardware_interfaces",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_interfaces",
+    "revision": "01ddd1cdde6127541cdcfcf8b26106ca4be326d1",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/lineage/compat",
+    "repository": "cloyuri_android_hardware_lineage_compat",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_lineage_compat",
+    "revision": "7d265bb0f9f7069e7bd11e5dedd43d0d645c015e",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/qcom/bootctrl",
+    "repository": "cloyuri_android_hardware_qcom_bootctrl",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_qcom_bootctrl",
+    "revision": "099df1c3eeec33766b91294abd352ee3555e3d27",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/qcom/display",
+    "repository": "cloyuri_android_hardware_qcom_display",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_qcom_display",
+    "revision": "4a80f1aaec9c6058f1e29867321a3a67f809d2f4",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/qcom/gps",
+    "repository": "cloyuri_android_hardware_qcom_gps",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_qcom_gps",
+    "revision": "9552eab5c55c60e3bcaf6f49f3218467971c3aeb",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/qcom/wlan",
+    "repository": "cloyuri_android_hardware_qcom_wlan",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_qcom_wlan",
+    "revision": "202f16a1116abda1b3dbf7d6da00ed659b2c7622",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "hardware/xiaomi",
+    "repository": "cloyuri_android_hardware_xiaomi",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_hardware_xiaomi",
+    "revision": "32f0eb5c1e164246e45c0f4757569e99ada94fd7",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "kernel/qcom-headers",
+    "repository": "cloyuri_android_kernel_qcom-headers",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_kernel_qcom-headers",
+    "revision": "3c7b895f64ec9414ee07e0a8acc124522b2438f5",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "packages/apps/CloyuriLauncher",
+    "repository": "cloyuri_android_packages_apps_CloyuriLauncher",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_apps_CloyuriLauncher",
+    "revision": "17caeab6ffbfc4d484455d529eb1956b57310116",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "packages/apps/Gallery2",
+    "repository": "cloyuri_android_packages_apps_Gallery2",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_apps_Gallery2",
+    "revision": "e5292fe1b77859ca958235d066a23ea00454ed9a",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "packages/apps/Settings",
+    "repository": "cloyuri_android_packages_apps_Settings",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_apps_Settings",
+    "revision": "ecf30fce2af570f8de468a21ceee3f9034e88bbe",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "packages/modules/Connectivity",
+    "repository": "cloyuri_android_packages_modules_Connectivity",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_modules_Connectivity",
+    "revision": "d80e2716ecde071b2e12ed7f60cfe7d143859992",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "packages/modules/NetworkStack",
+    "repository": "cloyuri_android_packages_modules_NetworkStack",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_modules_NetworkStack",
+    "revision": "1457ff0c698bd014b0c5744a0324e298f264da7c",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "packages/modules/Wifi",
+    "repository": "cloyuri_android_packages_modules_Wifi",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_modules_Wifi",
+    "revision": "fce9bcfbb43a664123e63da4b4ad8f03137a589d",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "shortcut-fe",
+    "repository": "cloyuri_android_shortcut-fe",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_shortcut-fe",
+    "revision": "9d9932a5343d1b4b924efb50a88a9e6969697e27",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "system/core",
+    "repository": "cloyuri_android_system_core",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_system_core",
+    "revision": "58e7e88899be387ad95268f5c87a9177287843dd",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "system/libbase",
+    "repository": "cloyuri_android_system_libbase",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_system_libbase",
+    "revision": "baa119493f3ef1df6afc6f2dcec16dda098efef4",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "system/media",
+    "repository": "cloyuri_android_system_media",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_system_media",
+    "revision": "6280866e7644f6033561be1ec0a5343fecfbfb1a",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "system/memory/libdmabufheap",
+    "repository": "cloyuri_android_system_memory_libdmabufheap",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_system_memory_libdmabufheap",
+    "revision": "fb97dee7b401fe092a8f214f2c31a6c4a5047804",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "system/netd",
+    "repository": "cloyuri_android_system_netd",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_system_netd",
+    "revision": "eae72d76dcb44a1dd6a50d3c6127f220cbe406a3",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "system/sepolicy",
+    "repository": "cloyuri_android_system_sepolicy",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_system_sepolicy",
+    "revision": "94400030372c2a21ea48885e421af5980a53e521",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/cloyuri",
+    "repository": "cloyuri_android_vendor_cloyuri",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_cloyuri",
+    "revision": "918e1ec1503f6acb93983c32678679814e9ab8f1",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/cloyuri-gapps",
+    "repository": "cloyuri_android_vendor_cloyuri-gapps",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_cloyuri-gapps",
+    "revision": "84fc237f092fcbc857dd4e4bbb15b9faed30c0f2",
+    "excluded_file_count": 24
+  },
+  {
+    "path": "vendor/nxp/opensource/driver",
+    "repository": "cloyuri_android_vendor_nxp_opensource_driver",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_nxp_opensource_driver",
+    "revision": "d23cb7133fea65ffffc8c283183dcbf4531299bc",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/nxp/opensource/keymaster",
+    "repository": "cloyuri_android_vendor_nxp_opensource_keymaster",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_nxp_opensource_keymaster",
+    "revision": "1137368c05bb07daaff97661231540c3f545b49f",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/bootjars",
+    "repository": "cloyuri_android_vendor_qcom_bootjars",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_bootjars",
+    "revision": "b50a00e5325d3be75a967d3415ed914e3df3c68a",
+    "excluded_file_count": 3
+  },
+  {
+    "path": "vendor/qcom/common",
+    "repository": "cloyuri_android_vendor_qcom_common",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_common",
+    "revision": "959cc4b49e9d04cffbad442cfed8ecd6d4b0b9f9",
+    "excluded_file_count": 1065
+  },
+  {
+    "path": "vendor/qcom/opensource/audio-hal/primary-hal",
+    "repository": "cloyuri_android_vendor_qcom_opensource_audio-hal_primary-hal",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_audio-hal_primary-hal",
+    "revision": "83c86f7eec99fc0863ba465e395393796cd70ccc",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/commonsys-intf/wfd",
+    "repository": "cloyuri_android_vendor_qcom_opensource_commonsys-intf_wfd",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_commonsys-intf_wfd",
+    "revision": "1fd1a7fa39536ea3a25a55d9069f4d836c923e2d",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/commonsys/wifi",
+    "repository": "cloyuri_android_vendor_qcom_opensource_commonsys_wifi",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_commonsys_wifi",
+    "revision": "f09b36a3dc42c04e6293ad7721d851e4bdae0854",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/core-utils-vendor",
+    "repository": "cloyuri_android_vendor_qcom_opensource_core-utils-vendor",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_core-utils-vendor",
+    "revision": "0052913ea2b5b196ce58aaf3895741bf4be3b683",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/data-ipa-cfg-mgr",
+    "repository": "cloyuri_android_vendor_qcom_opensource_data-ipa-cfg-mgr",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_data-ipa-cfg-mgr",
+    "revision": "056603c1ab9f7e19c9a7e898081e94df9061539d",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/dataipa",
+    "repository": "cloyuri_android_vendor_qcom_opensource_dataipa",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_dataipa",
+    "revision": "c205b47d573413ef39dff978cf7378478c2d3f56",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/datarmnet",
+    "repository": "cloyuri_android_vendor_qcom_opensource_datarmnet",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_datarmnet",
+    "revision": "c46e776b9ee07522037e8bcbf84e3ff418fa3eea",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/datarmnet-ext",
+    "repository": "cloyuri_android_vendor_qcom_opensource_datarmnet-ext",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_datarmnet-ext",
+    "revision": "2f6826df54bbbe1b55108211bc011b02df2bfc29",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/dataservices",
+    "repository": "cloyuri_android_vendor_qcom_opensource_dataservices",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_dataservices",
+    "revision": "9d001517e8dab9cebb2ec193a341a1e4337ba7b6",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/display-drivers",
+    "repository": "cloyuri_android_vendor_qcom_opensource_display-drivers",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_display-drivers",
+    "revision": "5bd9ef38a095a78bd502b2cf068141f991fa88cd",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/ecosw",
+    "repository": "cloyuri_android_vendor_qcom_opensource_ecosw",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_ecosw",
+    "revision": "2c1950c7dbb0aab5dbdf56019eca3a62085e48b3",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/fst-manager",
+    "repository": "cloyuri_android_vendor_qcom_opensource_fst-manager",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_fst-manager",
+    "revision": "0595e2721be86eb545f141201d271bc578859df7",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/healthd-ext",
+    "repository": "cloyuri_android_vendor_qcom_opensource_healthd-ext",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_healthd-ext",
+    "revision": "1672a850cef33d2d28f6de028e2a15b92d744f95",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/interfaces",
+    "repository": "cloyuri_android_vendor_qcom_opensource_interfaces",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_interfaces",
+    "revision": "b129960e13225f149803647734d59d7607af235c",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/lights",
+    "repository": "cloyuri_android_vendor_qcom_opensource_lights",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_lights",
+    "revision": "90ca5d4b3c2e3b7b03f618610f9273ece4d99bd6",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/mmc-utils",
+    "repository": "cloyuri_android_vendor_qcom_opensource_mmc-utils",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_mmc-utils",
+    "revision": "b1a14c13605ff8bf1bd8eb39164535fbc90d7695",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/pal",
+    "repository": "cloyuri_android_vendor_qcom_opensource_pal",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_pal",
+    "revision": "61f5ca3bc9c8c81b0d5747b10b92ac1fdcdee94a",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/power",
+    "repository": "cloyuri_android_vendor_qcom_opensource_power",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_power",
+    "revision": "9fddfc0594e8bb5bdc28452edc611a02a1a4bb11",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/recovery-ext",
+    "repository": "cloyuri_android_vendor_qcom_opensource_recovery-ext",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_recovery-ext",
+    "revision": "fdb4bff23e789f81a25df1e76cb1d5797dab8f26",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/securemsm-kernel",
+    "repository": "cloyuri_android_vendor_qcom_opensource_securemsm-kernel",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_securemsm-kernel",
+    "revision": "0f2eb65e597e442b6f0e64e1d0a0b5e6f2cd8a85",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/softap",
+    "repository": "cloyuri_android_vendor_qcom_opensource_softap",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_softap",
+    "revision": "4d45509d53fde282b8612c840c7a0afbd05e224e",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/thermal-engine",
+    "repository": "cloyuri_android_vendor_qcom_opensource_thermal-engine",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_thermal-engine",
+    "revision": "5aa913ae49a470fe29ef03616dc6f29617c39e62",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/thermal-hal",
+    "repository": "cloyuri_android_vendor_qcom_opensource_thermal-hal",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_thermal-hal",
+    "revision": "fdf1c7ebc367e090c8ce237f20e1849cda36f327",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/time-services",
+    "repository": "cloyuri_android_vendor_qcom_opensource_time-services",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_time-services",
+    "revision": "871f6d7e68438be630bb87ee2da09c49561714e5",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/tools",
+    "repository": "cloyuri_android_vendor_qcom_opensource_tools",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_tools",
+    "revision": "66cadb2f7b3aa444cd849f806f73249f948f73cf",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/touch-drivers",
+    "repository": "cloyuri_android_vendor_qcom_opensource_touch-drivers",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_touch-drivers",
+    "revision": "698b857d4ae08723e85fde7c695a094679450d09",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/usb",
+    "repository": "cloyuri_android_vendor_qcom_opensource_usb",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_usb",
+    "revision": "788cd3f9c934ff7512397db654671e2618e14950",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/vibrator",
+    "repository": "cloyuri_android_vendor_qcom_opensource_vibrator",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_vibrator",
+    "revision": "dec254eb5ba68cece7c9eed01b899836d41dcf1d",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/wlan/fw-api",
+    "repository": "cloyuri_android_vendor_qcom_opensource_wlan_fw-api",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_wlan_fw-api",
+    "revision": "ca04ee94f589265ae34a5fed3eb98960b634a617",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/wlan/platform",
+    "repository": "cloyuri_android_vendor_qcom_opensource_wlan_platform",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_wlan_platform",
+    "revision": "a4d8621de4c402f16e1923c10bc96dc84de4f101",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/wlan/qca-wifi-host-cmn",
+    "repository": "cloyuri_android_vendor_qcom_opensource_wlan_qca-wifi-host-cmn",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_wlan_qca-wifi-host-cmn",
+    "revision": "3560214b8af4bf914342893e4ce67af84582855c",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/opensource/wlan/qcacld-3.0",
+    "repository": "cloyuri_android_vendor_qcom_opensource_wlan_qcacld-3.0",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_opensource_wlan_qcacld-3.0",
+    "revision": "ebd10529014f14a723697c25925a672a0028d4f8",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/qcom/sdclang/config",
+    "repository": "cloyuri_android_vendor_qcom_sdclang_config",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_qcom_sdclang_config",
+    "revision": "6fc2385fe2d1aa295a1be09ec1e6402aba2cd80c",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/st/opensource/eSE-driver",
+    "repository": "cloyuri_android_vendor_st_opensource_eSE-driver",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_st_opensource_eSE-driver",
+    "revision": "cf0510f8b375e7b388fafe711170fc549f8e4219",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "vendor/xiaomi/camera",
+    "repository": "cloyuri_android_vendor_xiaomi_camera",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_xiaomi_camera",
+    "revision": "bd5e70e6008e6d478f3b4f1f43f8dc752429d67a",
+    "excluded_file_count": 6
+  },
+  {
+    "path": "vendor/xiaomi/fuxi",
+    "repository": "cloyuri_android_vendor_xiaomi_fuxi",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_xiaomi_fuxi",
+    "revision": "108d819deb49c976595fe45c0beb48847700688c",
+    "excluded_file_count": 1124
+  },
+  {
+    "path": "vendor/xiaomi/sm8550-common",
+    "repository": "cloyuri_android_vendor_xiaomi_sm8550-common",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_xiaomi_sm8550-common",
+    "revision": "d93bdf4157072c70bc80b1aba692eb80714e94a2",
+    "excluded_file_count": 1329
+  },
+  {
+    "path": "vendor/xiaomi/vibrator",
+    "repository": "cloyuri_android_vendor_xiaomi_vibrator",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_xiaomi_vibrator",
+    "revision": "f41527ffffb8a7d8e76ec26c5ce82f6d5278e5e9",
+    "excluded_file_count": 199
+  }
+]
