@@ -7,6 +7,13 @@
     "excluded_file_count": 0
   },
   {
+    "path": "device/honor/HNAAP",
+    "repository": "cloyuri_android_device_honor_HNAAP",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_honor_HNAAP",
+    "revision": "c7f771cb040388c3547307d13bdfa4841f672c8b",
+    "excluded_file_count": 355
+  },
+  {
     "path": "device/qcom/common",
     "repository": "cloyuri_android_device_qcom_common",
     "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_device_qcom_common",
@@ -108,7 +115,7 @@
     "path": "frameworks/base",
     "repository": "cloyuri_android_frameworks_base",
     "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_frameworks_base",
-    "revision": "d0e86080774e2e4a5354f7e05e55a0343b59b42c",
+    "revision": "ffe18eba27d01bc656a6b912d5c99a3e767e5c02",
     "excluded_file_count": 0
   },
   {
@@ -199,7 +206,7 @@
     "path": "packages/apps/Settings",
     "repository": "cloyuri_android_packages_apps_Settings",
     "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_apps_Settings",
-    "revision": "ecf30fce2af570f8de468a21ceee3f9034e88bbe",
+    "revision": "2623ecc321bf5c8652de2a5b3abe0685d3dddbda",
     "excluded_file_count": 0
   },
   {
@@ -214,6 +221,13 @@
     "repository": "cloyuri_android_packages_modules_NetworkStack",
     "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_modules_NetworkStack",
     "revision": "1457ff0c698bd014b0c5744a0324e298f264da7c",
+    "excluded_file_count": 0
+  },
+  {
+    "path": "packages/modules/Permission",
+    "repository": "cloyuri_android_packages_modules_Permission",
+    "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_packages_modules_Permission",
+    "revision": "63408bd133857adbef177facb588c7e37a42c33e",
     "excluded_file_count": 0
   },
   {
@@ -276,7 +290,7 @@
     "path": "vendor/cloyuri",
     "repository": "cloyuri_android_vendor_cloyuri",
     "url": "https://github.com/zhizhuzhizhuzhi/cloyuri_android_vendor_cloyuri",
-    "revision": "918e1ec1503f6acb93983c32678679814e9ab8f1",
+    "revision": "27f7779562b9d9292abef84f3508ac7853c436a7",
     "excluded_file_count": 0
   },
   {

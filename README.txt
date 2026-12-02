@@ -9,6 +9,7 @@ Source layout
   vendor/cloyuri                 shared branding, configuration and build tools
   frameworks/*, packages/*       framework, system UI, apps and system modules
   device/xiaomi/fuxi             Xiaomi 13 device configuration
+  device/honor/HNAAP             HONOR WIN device configuration (honor group)
   device/xiaomi/*-common         shared platform configuration
   vendor/*                      vendor integration and optional dependencies
 
@@ -57,3 +58,11 @@ Licensing
 The manifest and Cloyuri-authored publication documentation use Apache-2.0.
 This does not relicense the projects referenced by the manifest. Keep all
 upstream notices. Font and brand-asset notices remain in their own repository.
+
+
+HONOR WIN
+Include the honor group when initializing the same manifest:
+  repo init -u https://github.com/zhizhuzhizhuzhi/cloyuri_manifest -b cloyuri-17.0 -g default,honor
+The product is cloyuri_HNAAP-cp2a-userdebug. Its matched OEM images and
+proprietary libraries are external inputs. This public snapshot was not used
+to validate a clean HONOR WIN build.
