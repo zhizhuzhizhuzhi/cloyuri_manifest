@@ -15,11 +15,6 @@ Source layout
   device/honor/HNAAP         HONOR WIN configuration and partition contract
   vendor/*                   Vendor integration and external input definitions
 
-Settings owns the hotspot preferences. The Wi-Fi module implements the
-tethering policy. Product overlays declare hardware capabilities. Keep
-panel curves, touch sampling and memory thresholds with the product that
-has been tested with those values.
-
 Checkout
 --------
 
